@@ -1,0 +1,16 @@
+# Roteiro de estudo
+
+[Índice geral](../README.md) · [Formulário](Formulario.md) · [Índice de provas](../Provas/Markdown/README.md)
+
+Marque um bloco quando conseguir resolver seus exercícios sem a resolução aberta e explicar sua escolha de método.
+
+- [ ] **1. Erro estacionário, tipo e especificações temporais.** Monte a equação do laço, identifique integradores e aplique o teorema do valor final após checar estabilidade. Converta $M_p$ e $T_s$ em polos-alvo com a aproximação pedida. Treine com [2024.1, Q1a e Q2a](../Provas/Markdown/2024.1/questoes.md) e [2024.2, Q1a–b](../Provas/Markdown/2024.2/questoes.md).
+- [ ] **2. Leitura e projeto por Bode.** Identifique tipo, ordem (quando a informação sobre zeros permitir), ganho DC, MF e MG. Projete P e I para uma MF-alvo. Depois projete PI, PD e PID impondo a fase e o módulo na passagem escolhida. Use [2023.1, Q3](../Provas/Markdown/2023.1/questoes.md), [2024.2, Q2](../Provas/Markdown/2024.2/questoes.md) e [2021.2, Q2](../Provas/Markdown/2021.2/questoes.md). Deixe [2026.1, Q2](../Provas/Markdown/2026.1/questoes.md) para o simulado.
+- [ ] **3. LGR, sinais e refinamento.** Esboce ramos, segmentos e assíntotas, obtenha um polo real duplo por derivada e um par complexo por ângulo e módulo. Compare os polos restantes com o par projetado. Pratique com [2021.2, Q1](../Provas/Markdown/2021.2/questoes.md), [2023.2, Q1](../Provas/Markdown/2023.2/questoes.md) e [2024.1, Q1](../Provas/Markdown/2024.1/questoes.md). Revise o LGR generalizado no [Tema 9](../Aulas/Markdown/tema-09.md) e use [2025.2, Q1](../Provas/Markdown/2025.2/questoes.md) para o caso de ganho negativo.
+- [ ] **4. PID por Ziegler–Nichols.** Reconstrua a planta com o ganho DC e os polos. Use Routh para achar a fronteira de estabilidade e a frequência crítica. Converta $K_p,T_i,T_d$ para $K_p,K_i,K_d$ e reconheça o zero duplo do PID de malha fechada. Treine [2025.1, Q1](../Provas/Markdown/2025.1/questoes.md) e [2025.2, Q2](../Provas/Markdown/2025.2/questoes.md).
+- [ ] **5. Nyquist e aspectos práticos.** Conte $P,N,Z$ usando a convenção do [Tema 10](../Aulas/Markdown/tema-10.md) e os [exemplos MATLAB](../Aulas/Markdown/README.md#scripts-matlab). No [Tema 11](../Aulas/Markdown/tema-11.md), pratique fase do atraso, Padé, modelo interno, sinais de saturação, lógica do clamping e compensação feedforward. Resolva [2023.1, Q1–Q2](../Provas/Markdown/2023.1/questoes.md) explicando o porquê da separação das malhas e quando o integrador congela.
+- [ ] **6. Simulado.** Faça a [prova de 2026.1](../Provas/Markdown/2026.1/questoes.md) inteira sem a resolução. Ao corrigir, confira o sinal no LGR, a verificação dos três requisitos da Q1, os cruzamentos das curvas da Q2 e as unidades dos zeros. Refaça os itens que exigiram consulta ou reveja [2025.1, Q2](../Provas/Markdown/2025.1/questoes.md) e [2025.2, Q3](../Provas/Markdown/2025.2/questoes.md) para variantes com PID.
+
+## Para estudar com um agente
+
+Peça uma questão por vez e diga em que etapa travou. Um bom teste é pedir ao agente que confira só a equação característica ou a fase-alvo. Depois de terminar a conta, peça para conferir ganho, unidade, polos restantes e hipóteses usadas. Para itens de Bode, use a figura do enunciado durante a resolução e cite os pontos lidos no gráfico.
